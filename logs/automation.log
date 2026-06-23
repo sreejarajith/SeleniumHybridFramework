@@ -1,0 +1,13 @@
+2026-06-23 12:15:57.627 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-06-23 12:15:57.631 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-06-23 12:19:05.391 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-06-23 12:19:05.395 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-06-23 12:19:05.747 [main] INFO  com.Sreeja.SaucedemoPages.BrowserInitialization - Reading files
+2026-06-23 12:21:24.308 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-06-23 12:21:24.314 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-06-23 12:21:24.674 [main] INFO  com.Sreeja.SaucedemoPages.BrowserInitialization - Reading files
+2026-06-23 12:21:27.478 [main] INFO  com.Sreeja.SaucedemoPages.BrowserInitialization - get URL
+2026-06-23 12:21:27.838 [main] INFO  com.Sreeja.SaucedemoPages.BrowserInitialization - Reading files
+2026-06-23 12:21:29.196 [main] INFO  com.Sreeja.SaucedemoPages.BrowserInitialization - get URL
+2026-06-23 12:21:29.550 [main] INFO  com.Sreeja.SaucedemoPages.BrowserInitialization - Reading files
+2026-06-23 12:21:30.867 [main] INFO  com.Sreeja.SaucedemoPages.BrowserInitialization - get URL

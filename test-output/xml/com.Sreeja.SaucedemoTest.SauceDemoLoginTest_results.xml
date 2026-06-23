@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Default test"
+           tests="3"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="1.168">
+    <properties></properties>
+
+
+
+            <testcase
+                name="saucedemoTestLogin"
+                time="0.466"
+                classname="com.Sreeja.SaucedemoTest.SauceDemoLoginTest">
+            </testcase>
+            <testcase
+                name="saucedemoTestLogin"
+                time="0.347"
+                classname="com.Sreeja.SaucedemoTest.SauceDemoLoginTest">
+            </testcase>
+            <testcase
+                name="saucedemoTestLogin"
+                time="0.355"
+                classname="com.Sreeja.SaucedemoTest.SauceDemoLoginTest">
+            </testcase>
+</testsuite>
